@@ -1,0 +1,1 @@
+## This is an excel sheet for an execution of Data Analysis for the training of an AI model on the basis of 7 levels: Code, Token, Lemma, Emotion, Sentiment, Sensitivity (work in progress), and the Co-Reference (which references the code).
